@@ -1,0 +1,20 @@
+
+# IDEs
+.idea/
+.vscode/
+
+# Java / Maven
+**/target/
+*.class
+
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
